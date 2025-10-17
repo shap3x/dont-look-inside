@@ -1,0 +1,5 @@
+.godot/
+.import/
+*.so
+*.os
+.sconsign.dblite
