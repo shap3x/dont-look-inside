@@ -10,7 +10,11 @@ config_version=5
 
 [application]
 
-config/name="demo"
-run/main_scene="uid://b76nya3is84kv"
+config/name="Dontlookinside"
+run/main_scene="uid://caqai3n1whww3"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

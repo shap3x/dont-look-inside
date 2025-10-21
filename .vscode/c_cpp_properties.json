@@ -6,7 +6,8 @@
                 "${workspaceFolder}/godot-cpp/gen/include",
                 "${workspaceFolder}/godot-cpp/include",
                 "${workspaceFolder}/include",
-                "${workspaceFolder}/**"
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/godot-cpp/gdextension"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/g++",
